@@ -1,0 +1,182 @@
+/* Variáveis de Cores */
+:root {
+    --primary-color: #6a4c9c; /* Roxo principal dos botões/destaques */
+    --light-purple: #f3f0f7; /* Roxo claro para o background de elementos */
+    --text-dark: #333;
+    --text-medium: #666;
+    --text-light: #999;
+    --border-color: #eee;
+    --background-light: #f9f9f9;
+}
+
+/* Reset Básico e Fonte Montserrat */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light); /* Fundo sutilmente cinza */
+    padding-top: 80px; /* Espaço para o header fixo */
+}
+
+/* --- Header (Agenda Cultural) --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.auth-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.auth-links a:last-child {
+    color: var(--primary-color); /* Destaque Cadastro/Login */
+}
+
+.auth-links a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Layout Principal --- */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center; /* Centraliza o cartão de aprovação */
+}
+
+/* --- Cartão de Aprovação (Similar aos cards da imagem) --- */
+.approval-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    max-width: 500px; /* Tamanho razoável para a tela de confirmação */
+    text-align: center;
+    width: 100%;
+}
+
+.approval-card h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: var(--text-medium);
+    margin-bottom: 25px;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 25px 0;
+}
+
+/* --- Detalhes da Inscrição --- */
+.details {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: var(--text-medium);
+}
+
+.detail-value {
+    font-weight: 400;
+    color: var(--text-dark);
+}
+
+/* --- Instruções e Botões --- */
+.instructions {
+    color: var(--text-medium);
+    font-style: italic;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.button {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, opacity 0.3s;
+    font-size: 1rem;
+}
+
+.primary-button {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.primary-button:hover {
+    background-color: #573e80; /* Tom mais escuro */
+}
+
+.secondary-button {
+    background-color: #fff;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.secondary-button:hover {
+    background-color: var(--light-purple);
+}
+
+/* --- Responsividade Básica --- */
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 20px;
+    }
+
+    .approval-card {
+        margin: 0 10px;
+        padding: 30px 20px;
+    }
+}
